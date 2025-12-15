@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuttab Al-Badar Indonesia</title>
+
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#333}
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1580584126903-c17d41830450') center/cover;
+display:flex;align-items:center;justify-content:center;text-align:center;color:#fff
+}
+.hero img{width:130px;margin-bottom:15px}
+.hero h1{font-size:42px;margin:5px 0}
+.hero p{font-size:18px}
+.btn{
+display:inline-block;margin-top:20px;padding:12px 30px;
+background:#f5c400;color:#000;text-decoration:none;border-radius:5px;font-weight:bold
+}
+section{padding:60px 10%}
+.about,.visi{text-align:center}
+.program{background:#f7f7f7}
+.cards{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.card{
+background:#fff;width:300px;border-radius:10px;
+overflow:hidden;box-shadow:0 5px 10px rgba(0,0,0,.1)
+}
+.card img{width:100%;height:200px;object-fit:cover}
+.card h3{padding:15px 15px 0}
+.card p{padding:0 15px 20px}
+.form-box{max-width:500px;margin:auto}
+input,textarea{width:100%;padding:10px;margin:8px 0}
+iframe{width:100%;height:300px;border:0}
+.cta{background:#000;color:#f5c400;text-align:center}
+footer{text-align:center;padding:20px;background:#111;color:#fff}
+@media(max-width:768px){.hero h1{font-size:32px}}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+<div>
+<img src="logo.png" alt="Logo Kuttab Al-Badar">
+<h1>Kuttab Al-Badar Indonesia</h1>
+<p>Mendidik Sesuai Sunnah</p>
+<a href="#daftar" class="btn">Daftar Sekarang</a>
+</div>
+</div>
+
+<!-- TENTANG -->
+<section class="about">
+<h2>Tentang Kuttab Al-Badar Indonesia</h2>
+<p>
+Kuttab Al-Badar Indonesia adalah lembaga pendidikan dasar Islam
+yang berfokus pada penanaman akidah, adab, dan Al-Qur’an
+sesuai manhaj Ahlus Sunnah wal Jama’ah.
+</p>
+</section>
+
+<!-- VISI MISI -->
+<section class="visi">
+<h2>Visi & Misi</h2>
+<p><strong>Visi</strong><br>
+Melahirkan generasi beriman, beradab, dan berilmu sesuai Sunnah.
+</p>
+<p><strong>Misi</strong><br>
+• Menanamkan tauhid sejak dini<br>
+• Membiasakan adab Islami dalam kehidupan<br>
+• Mendidik dengan Al-Qur’an dan Sunnah<br>
+• Meneladani pendidikan Rasulullah ﷺ
+</p>
+</section>
+
+<!-- PROGRAM -->
+<section class="program">
+<h2 style="text-align:center">Program Unggulan</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604881991720-f91add269bed">
+<h3>Akidah & Adab</h3>
+<p>Fondasi utama pendidikan sesuai Sunnah.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+<h3>Al-Qur’an</h3>
+<p>Membaca, menghafal, dan mengamalkan Al-Qur’an.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f">
+<h3>Karakter Islami</h3>
+<p>Membentuk anak shalih, disiplin, dan bertanggung jawab.</p>
+</div>
+</div>
+</section>
+
+<!-- FORM -->
+<section id="daftar">
+<h2 style="text-align:center">Form Pendaftaran</h2>
+<div class="form-box">
+<input id="anak" placeholder="Nama Anak">
+<input id="ortu" placeholder="Nama Orang Tua">
+<input id="usia" placeholder="Usia Anak">
+<input id="wa" placeholder="No WhatsApp">
+<textarea id="alamat" placeholder="Alamat Lengkap"></textarea>
+<a class="btn" onclick="kirimWA()">Kirim via WhatsApp</a>
+</div>
+</section>
+
+<!-- MAP -->
+<section>
+<h2 style="text-align:center">Alamat Kuttab</h2>
+<p style="text-align:center">
+Jl. Kp Karet RT 001/RW 012 No. 2<br>
+Kel. Tajurhalang, Kec. Tajurhalang<br>
+Kab. Bogor
+</p>
+<iframe src="https://www.google.com/maps?q=Tajurhalang+Bogor&output=embed"></iframe>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<h2>Informasi Pendaftaran</h2>
+<p>Hubungi Admin Kuttab Al-Badar Indonesia</p>
+<a href="https://wa.me/6288292246817" class="btn">WhatsApp Admin</a>
+</section>
+
+<footer>
+<p>© 2025 Kuttab Al-Badar Indonesia</p>
+</footer>
+
+<script>
+function kirimWA(){
+let pesan = `Pendaftaran Kuttab Al-Badar Indonesia%0A
+Nama Anak: ${anak.value}%0A
+Orang Tua: ${ortu.value}%0A
+Usia: ${usia.value}%0A
+Alamat: ${alamat.value}`;
+window.open("https://wa.me/6288292246817?text="+pesan);
+}
+</script>
+
+</body>
+</html>
